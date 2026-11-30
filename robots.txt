@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Design preview: pages carry noindex.
+Sitemap: https://rgwebd.github.io/davidkingattorney-demo/sitemap.xml

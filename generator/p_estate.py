@@ -1,0 +1,30 @@
+from shell import *
+def estate():
+    chk=''.join(f'<label><input type="checkbox" value="{e(c)}"><span>{e(c)}</span></label>' for c in COMPLEX)
+    tabs=''.join(f'<button role="tab" id="tt{i}" aria-controls="tp{i}" aria-selected="{"true" if i==0 else "false"}" tabindex="{0 if i==0 else -1}">{e(t[0])}</button>' for i,t in enumerate(TRUSTS))
+    panels=''.join(f'<div class="fpanel" role="tabpanel" id="tp{i}" aria-labelledby="tt{i}" tabindex="0"{"" if i==0 else " hidden"}><h3>{e(t)}</h3><p>{e(a)}</p>{f"<p class=aside>{e(b)}</p>" if b else ""}{FROM_SITE()}</div>' for i,(t,a,b) in enumerate(TRUSTS))
+    media=arch('office-entry','The arched brick entrance of the law office on Kingsley Avenue',None,'5/6','52% 45%',True)
+    body=phero('estate-planning.html','Wills · Trusts · Estate Planning','Plan for the people <em>you love</em>, face to face.',
+     'Simple and complex wills, trusts, gifting and advance directives. His goals, in his own words: minimize or eliminate your liability for the federal estate tax, and minimize or eliminate the necessity of probate after your death.',media,'Estate Planning','Wills')
+    body+=f'''
+<section class="sec" id="wills"><div class="wrap two"><div class="prose"><span class="kick">Wills</span><h2 class="split">Simple wills, and wills that need more.</h2>
+<p>The office prepares both <strong>simple wills</strong> and <strong>complex wills</strong>. If necessary, your estate is analyzed on an asset-by-asset basis to arrive at a total dollar value subject to the Federal Estate Tax, with a strategy and options to review if it is over the threshold.</p>
+<p>The estate planning process frequently takes more than one office or telephone conference, and every office conference is face to face with an attorney, never with staff persons. Each plan is customized to your situation.</p>{FROM_SITE()}</div>
+<div class="chk" data-r><h3>When is a will “complex”? <output>0 of 8</output></h3><p class="note" style="margin-top:0">His website lists these situations. Tick any that sound like your family.</p>{chk}
+<div class="meter" aria-hidden="true"><i></i></div><div class="res" aria-live="polite"><b></b><span></span></div>
+<div class="ctas" style="margin-top:16px"><a class="btn brick" data-willmail href="mailto:{EMAIL}">{ic("mail")}Email this list to the office</a>{call_btn('ghost',"Call instead",'')}</div>
+<p class="note">Opens a pre-filled email in your own mail app. Please don’t include confidential details.</p></div></div></section>
+<section class="sec paper2" id="trusts"><div class="wrap"><div class="head"><span class="kick">Trusts</span><h2 class="split">Six kinds of trust, explained plainly.</h2><p class="lead">Some, but not all, of the types of trusts the office creates. Open a folder to read how his site describes each one.</p></div>
+<div class="ftabs" role="tablist" aria-label="Types of trusts">{tabs}</div>{panels}</div></section>
+<section class="sec dark grain" id="directives"><div class="wrap"><div class="head"><span class="kick">Advance directives</span><h2 class="split">Living wills, health care surrogates and powers of attorney.</h2></div>
+<div class="two"><div><div class="toggle" role="group" aria-label="Compare powers of attorney"><button type="button" aria-pressed="true" data-show="poa-g">General power of attorney</button><button type="button" aria-pressed="false" data-show="poa-d">Durable power of attorney</button></div>
+<ul class="poa" id="poa-g"><li><b>1</b>Typically, but not always, used for a specific event or a specific transaction. Sometimes given by a parent to an adult child or other relative.</li><li><b>2</b>Typically has a limited time of duration.</li><li class="key"><b>3</b>A general power of attorney lapses at the signer’s death or incompetency.</li></ul>
+<ul class="poa" id="poa-d" hidden><li><b>1</b>Typically given by one spouse to the other spouse, or from a parent to a child or from a child to a parent.</li><li><b>2</b>Typically includes a broad range of powers for many different kinds of events or transactions.</li><li><b>3</b>A durable power of attorney is valid until revoked.</li><li class="key"><b>4</b>It lapses on the death of the signer, but it does not lapse at the signer’s incompetency.</li></ul>
+<p class="note">Point 3 or 4 is the key difference. Wording from his website.</p></div>
+<div class="dqs" style="margin-top:0"><div class="dq"><h3>Living Will</h3><blockquote>“If I am in a terminal condition, with no hope of recovery (as determined by 2 individual physicians), do not connect my body to a machine to keep my body alive artificially.”</blockquote><p class="note">A living will, in its simplest form.</p></div>
+<div class="dq"><h3>Health Care Surrogate</h3><blockquote>“If I am physically or mentally unable to communicate my wishes, concerning my health care decisions, to my doctor, to my nurse or to my hospital, then I want the person named in this document to do so for me.”</blockquote><p class="note">A health care surrogate, in its simplest form.</p></div></div></div></div></section>
+<section class="sec" id="gifting"><div class="wrap two"><div><span class="kick">Gifting</span><h2 class="split">Giving to family during your lifetime.</h2></div><div class="prose">
+<p>Many clients like to make gifts to their children or other loved ones, on an annual basis or less regularly. Gifts that exceed a specific dollar amount in a year require a Federal Gift Tax Return with the IRS, and the office frequently helps clients with their gifting strategy.</p>
+<p>The federal estate and gift tax thresholds change over time, so call the office for the current figures that apply to you.</p>{FROM_SITE()}</div></div></section>
+{cta_band('Start your estate plan')}'''
+    return page('estate-planning.html','Wills, Trusts & Estate Planning | David A. King, Attorney, Orange Park FL','Simple and complex wills, living trusts, children’s, insurance, special needs, pet and scholarship trusts, living wills, health care surrogates and powers of attorney in Orange Park, FL.',body)

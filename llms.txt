@@ -1,0 +1,34 @@
+# David A. King, Attorney at Law
+> Business and estate planning law office of attorney David A. King, 1416 Kingsley Avenue, Orange Park, FL 32073. Practicing in Orange Park since 1986. Design preview by RGWebD (not the official website).
+
+- Phone: (904) 269-6699 · Fax: (904) 269-6622 · Email: davidking7@att.net
+- Hours: Monday–Friday 9:00 AM–5:00 PM; closed Saturday and Sunday. Phones answered at lunchtime; evening appointments available upon request.
+- Google Business Profile: https://www.google.com/maps?cid=4928753249740987310 (rated 4.9 from 16 Google reviews)
+- Current website: http://www.davidkingattorney.com/
+- The Florida Bar: David Albert King, Bar #343005, member in good standing (https://www.floridabar.org/directories/find-mbr/?lName=King&fName=David&sdx=N&eligible=N&deceased=N&city=Orange%20Park&pageNumber=1&pageSize=10)
+- Accessibility (Google): Wheelchair-accessible entrance, Wheelchair-accessible parking lot, Wheelchair-accessible restroom
+
+## Areas of practice
+- Wills, Trusts & Estate Planning: Simple and complex wills, trusts, gifting and advance directives, planned face to face with the attorney.
+- Corporations, Partnerships & LLCs: Forming a new entity, minutes, ownership changes, buy/sell agreements and fictitious name filings.
+- Purchase or Sale of a Business: Buyers and sellers of businesses and professional practices, from letter of intent to closing.
+- Commercial Real Estate: Contracts, closings, deeds, notes and mortgages, easements, title searches and title insurance.
+- Tax Deferred (1031) Exchanges: Exchange trust agreements and acting as qualified intermediary and trustee.
+- Franchises: Reviewing franchise disclosure documents and advising existing franchisees.
+
+## Background (from his website)
+- B.S. Business Administration, The Ohio State University, 1975, cum laude; J.D., Florida State University, 1981.
+- Opened his Orange Park office in 1986 after relocating from Dayton, Ohio.
+- President, Clay County Bar Association (1989–1990, 2011); Legal Counsel, Clay County Chamber of Commerce (1987–2005, 2011–2013).
+- Author of the bills behind Florida Statutes 201.02(7) (HB 153, law May 30, 1997) and HB 791 (law in 2001; his site lists F.S. 222.25(3)).
+
+## Pages
+- https://rgwebd.github.io/davidkingattorney-demo/: Home
+- https://rgwebd.github.io/davidkingattorney-demo/estate-planning.html: Wills, trusts, gifting, advance directives
+- https://rgwebd.github.io/davidkingattorney-demo/business.html: Entity formation, purchase or sale of a business, franchises
+- https://rgwebd.github.io/davidkingattorney-demo/real-estate.html: Commercial real estate and 1031 exchanges (45/180-day periods)
+- https://rgwebd.github.io/davidkingattorney-demo/about.html: Biography, timeline, the laws he helped write
+- https://rgwebd.github.io/davidkingattorney-demo/reviews.html: Google reviews
+- https://rgwebd.github.io/davidkingattorney-demo/contact.html: Phone, email, hours, directions, map
+
+The hiring of a lawyer is an important decision that should not be based solely on advertisements. Before you decide, ask us to send you free, written information about our qualifications and experience.
