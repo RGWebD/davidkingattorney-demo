@@ -1,8 +1,8 @@
 from shell import *
 def business():
     fm=''.join(f'<li>{e(s)}</li>' for s in FORMATION)
-    sale=''.join(f'<div class="step" data-n="{i+1}"><h4>{e(t)}</h4><p>{e(d)}</p>{"<div class=wax aria-hidden=true>CLOSED</div>" if i==len(SALE)-1 else ""}</div>' for i,(t,d) in enumerate(SALE))
-    media=f'<figure class="frame">{pic("office-sign","The brick monument sign reading David A. King, Attorney at Law in gold letters",eager=True)}<figcaption>The sign out front on Kingsley Avenue</figcaption></figure>'
+    sale=''.join(f'<div class="step" data-n="{i+1}"><h4><small>Step {i+1}</small>{e(t)}</h4><p>{e(d)}</p>{"<div class=wax aria-hidden=true>CLOSED</div>" if i==len(SALE)-1 else ""}</div>' for i,(t,d) in enumerate(SALE))
+    media=f'<figure class="frame">{pic("office-sign","The brick monument sign reading David A. King, Attorney at Law in gold letters",eager=True)}<figcaption>The sign out front on Kingsley Avenue</figcaption></figure><div class="folders" aria-label="Documents drafted when forming a company"><div style="--d:0"><small>Step 4</small>Articles of Organization</div><div style="--d:1"><small>Step 5</small>Operating Agreement</div><div style="--d:2"><small>Step 6</small>Stock Certificates</div></div>'
     body=phero('business.html','Business Law','From forming the company <em>to selling it.</em>',
      'Corporations, partnerships and limited liability companies, the purchase or sale of businesses and professional practices, and franchises. More than thirty-five years of experience in this area, as his website puts it.',media,'Business Law','LLC')
     body+=f'''

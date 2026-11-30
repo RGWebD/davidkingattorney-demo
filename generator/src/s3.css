@@ -1,7 +1,7 @@
 /* ---------- laws he helped write ---------- */
 .laws{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center}
 .laws>*{min-width:0}
-.stack{position:relative;height:520px}
+.stack{position:relative;height:600px}
 .letter{position:absolute;width:min(78%,400px);background:#fbf7ee;color:#2a2620;border-radius:6px;padding:30px 30px 26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7),0 0 0 1px rgba(0,0,0,.05);transition:transform 1.1s var(--ease);font-size:14.5px;line-height:1.55}
 .letter::before{content:"";position:absolute;inset:0;border-radius:6px;background:repeating-linear-gradient(0deg,transparent 0 27px,rgba(156,63,46,.05) 27px 28px);pointer-events:none}
 .letter .lh{font:700 12px/1.3 var(--caps);letter-spacing:.16em;text-align:center;color:#4b3f2c;border-bottom:1px solid #d9ccb2;padding-bottom:12px;margin-bottom:14px}
@@ -10,8 +10,8 @@
 .letter blockquote{margin:0;font-style:italic}
 .letter .sig{margin-top:14px;font:600 13px/1.3 var(--body);color:#4b3f2c}
 .letter .sig span{display:block;font-weight:400;color:#6b6152;font-size:12px}
-.letter.a{left:0;top:20px;transform:rotate(-7deg) translate(30px,40px)}
-.letter.b{right:0;top:80px;transform:rotate(5deg) translate(-40px,0)}
+.letter.a{left:0;top:0;transform:rotate(-7deg) translate(30px,40px)}
+.letter.b{right:0;top:190px;transform:rotate(5deg) translate(-40px,-60px)}
 .in .letter.a,.stack.in .letter.a{transform:rotate(-4deg)}
 .in .letter.b,.stack.in .letter.b{transform:rotate(3deg)}
 .wax{position:absolute;right:8%;bottom:6px;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c4553f,#7d2a1c 70%);display:grid;place-items:center;color:#f3d9b5;font:700 11px/1.1 var(--caps);text-align:center;letter-spacing:.08em;box-shadow:0 8px 18px -6px #000,inset 0 0 0 6px rgba(0,0,0,.12);transform:scale(2.2) rotate(-25deg);opacity:0;transition:transform .5s cubic-bezier(.3,1.6,.5,1) 1s,opacity .2s 1s;z-index:3}

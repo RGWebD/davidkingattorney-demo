@@ -91,7 +91,7 @@ const lb=$('.tlb');if(lb){const im=$('img',lb),cl=$('button',lb);let last=null;
  const close=()=>{lb.hidden=true;im.removeAttribute('src');document.body.style.overflow='';last&&last.focus()};
  cl.addEventListener('click',close);lb.addEventListener('click',e=>{if(e.target===lb)close()});addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='Tab'){e.preventDefault();cl.focus()}})}
 /* request form -> pre-filled email */
-const fm=$('form.req');if(fm){fm.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(fm);const body=`Name: ${f.get('name')}\nPhone: ${f.get('phone')}\nBest time to call: ${f.get('time')}\nTopic: ${f.get('topic')}\n\n${f.get('note')||''}`;location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Call-back request: '+f.get('topic'))+'&body='+encodeURIComponent(body)});
+const fm=$('form.req');if(fm){fm.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(fm);const body=`Name: ${f.get('name')}\nPhone: ${f.get('phone')}\nBest time to call: ${f.get('time')}\nTopic: ${f.get('topic')}\n\n${f.get('note')||''}`;fm._last=body;if(fm._dry)return;location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Call-back request: '+f.get('topic'))+'&body='+encodeURIComponent(body)});
  const q=new URLSearchParams(location.search).get('topic');if(q){const s=fm.querySelector('select');[...s.options].forEach(o=>{if(o.value===q)s.value=q})}}
 /* demo tab */
 const dm=$('.demo');if(dm){try{if(sessionStorage.getItem('dk-demo'))dm.remove()}catch(e){}const x=$('.demo button');x&&x.addEventListener('click',()=>{dm.remove();try{sessionStorage.setItem('dk-demo',1)}catch(e){}})}

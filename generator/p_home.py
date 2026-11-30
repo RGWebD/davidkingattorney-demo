@@ -36,7 +36,7 @@ def home():
 <div class="st"><span class="odo" data-odo="1986">1986</span><small>Practicing in Orange Park since</small></div>
 <div class="st"><span class="odo" data-odo="4.9">4.9</span><small>Google rating · {NREV} reviews</small></div>
 <div class="st"><span class="odo" data-odo="63">63</span><small>Items on the closing document checklist</small></div>
-<div class="st"><span class="odo" data-odo="2">2</span><small>Florida laws he wrote the bills for</small></div>
+<div class="st"><span class="odo" data-odo="2">2</span><small>Bills he authored that became Florida law</small></div>
 </div></div></section>
 <section class="sec dark deep grain"><div class="wrap laws"><div>{letters_stack()}</div>
 <div><span class="kick">From a legal-aid case to the statute books</span><h2 class="split">He wrote the fix into Florida law.</h2>
@@ -49,8 +49,8 @@ def home():
 <div class="ctas" style="margin-top:26px"><a class="btn pine" href="reviews.html">All reviews {ic("arrow")}</a></div></div></section>
 <section class="sec paper2"><div class="wrap find"><div class="hsf" data-r>
 {pic('office-street','The brick office building at 1416 Kingsley Avenue with its monument sign on the lawn, framed by tall pines')}
-<div class="hs" style="--x:16%;--y:84%"><button type="button" aria-expanded="false" aria-label="Monument sign">1</button><span class="lbl">The brick monument sign at the road</span></div>
-<div class="hs" style="--x:62%;--y:74%"><button type="button" aria-expanded="false" aria-label="Arched entrance">2</button><span class="lbl">The arched front entrance</span></div>
+<div class="hs" style="--x:12.5%;--y:84%"><button type="button" aria-expanded="false" aria-label="Monument sign">1</button><span class="lbl">The brick monument sign at the road</span></div>
+<div class="hs" style="--x:60%;--y:78%"><button type="button" aria-expanded="false" aria-label="Arched entrance">2</button><span class="lbl">The arched front entrance</span></div>
 <div class="hs" style="--x:40%;--y:94%"><button type="button" aria-expanded="false" aria-label="Kingsley Avenue">3</button><span class="lbl">Kingsley Avenue, in the Town of Orange Park</span></div></div>
 <div><span class="kick">Finding the office</span><h2 class="split">Look for the brick sign.</h2><p>{ADDR}. Wheelchair-accessible entrance, parking lot and restroom.</p>
 <ol class="dirs"><li><b>1</b><span><strong>From Blanding Boulevard:</strong> take Kingsley Avenue east 1.3 miles. The office is on the right, just past SouthState Bank.</span></li>

@@ -32,7 +32,7 @@ def reviews():
     body=phero('reviews.html','Google reviews','Clients in <em>their own words.</em>',f'Rated {RATING} out of 5 from {NREV} Google reviews: fifteen 5-star reviews and one 4-star review.',gauge,'Reviews','4.9',
       f'<div class="ctas">{gbp_link("See our Google reviews","btn")}{call_btn("ghost")}</div>')
     body+=f'''<section class="sec"><div class="wrap"><div class="rhead"><div><span class="kick">Selected reviews</span><h2 class="split">Quoted exactly as written.</h2></div><div class="rbig"><b>{RATING}</b><div>{stars(RATING)}<br>{gbp_link(f"See all {NREV} on Google")}</div></div></div>
-<div class="rgrid" style="grid-template-columns:repeat(2,1fr)">{revs}</div>
+<div class="rgrid r2">{revs}</div>
 <p class="note">Reviews are from Google and appear unedited, spelling included. Every matter is different, and reviews are not a promise of any outcome. Read every review on <a href="{GBP}" target="_blank" rel="noopener">his Google Business Profile</a>.</p></div></section>{cta_band()}'''
     return page('reviews.html','Google Reviews | David A. King, Attorney at Law, Orange Park FL',f'David A. King is rated {RATING} out of 5 from {NREV} Google reviews. Read what clients say about wills, estate planning, commercial real estate and LLC formation.',body)
 import math
