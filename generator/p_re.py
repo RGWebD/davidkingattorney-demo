@@ -10,7 +10,7 @@ def dial():
         a=d/180*2*math.pi-math.pi/2; r=R+56
         lab+=f'<text x="{250+r*math.cos(a):.1f}" y="{250+r*math.sin(a)+5:.1f}" text-anchor="middle" font-family="Cinzel,serif" font-weight="700" font-size="15" fill="#E5CD93">{t}</text>'
     C=2*math.pi*R
-    return f'''<div class="dial"><svg viewBox="0 0 500 500" role="img" aria-label="A 180-day exchange clock: the first 45 days are the identification period, and the full 180 days are the closing period">
+    return f'''<div class="dial"><svg viewBox="-44 -44 588 588" role="img" aria-label="A 180-day exchange clock: the first 45 days are the identification period, and the full 180 days are the closing period">
 <circle cx="250" cy="250" r="{R}" fill="none" stroke="#0C211C" stroke-width="26"/>
 <circle class="arcC" cx="250" cy="250" r="{R}" stroke="#B65340" transform="rotate(-90 250 250)" style="--len:{C:.1f}"/>
 <circle class="arcI" cx="250" cy="250" r="{R}" stroke="#C8A45C" transform="rotate(-90 250 250)" style="--len:{C*45/180:.1f}"/>
