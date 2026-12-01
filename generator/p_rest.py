@@ -56,7 +56,7 @@ def contact():
 <p>The phones are answered during lunchtime, and evening appointments are available upon request. Closed Saturday and Sunday. Holiday hours may vary, so call ahead.</p>{status_chip()}</div>
 <div><div class="hchart" data-a="{A}" data-b="{B}" role="img" aria-label="Weekly hours: Monday to Friday 9 AM to 5 PM, closed weekends"><div class="ax">{ax}</div>{cols}<div class="now" hidden></div></div></div></div></section>
 <section class="sec" id="request"><div class="wrap two"><div><span class="kick">Request a call</span><h2 class="split">Tell the office when to call you.</h2>
-<p>This opens a pre-filled email in your own mail app, addressed to the office. Nothing is sent from this page, and there is no online booking.</p>
+<p>This opens a pre-filled email in your own mail app, addressed to the office. Nothing is sent from this page; to set an appointment, call the office.</p>
 <p class="note">{NOTADVICE}</p></div>
 <form class="form req" novalidate><div class="row"><label>Your name<input name="name" autocomplete="name" required></label><label>Phone<input name="phone" type="tel" autocomplete="tel" required></label></div>
 <div class="row"><label>Best time to call<select name="time"><option>Morning</option><option>Lunchtime</option><option>Afternoon</option><option>Ask about an evening appointment</option></select></label><label>Topic<select name="topic">{opts}</select></label></div>

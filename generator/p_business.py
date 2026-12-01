@@ -13,7 +13,7 @@ def business():
 <ol class="binder" aria-label="The 14-step formation process">{fm}</ol></div></section>
 <section class="sec dark grain" id="sale"><div class="outline" aria-hidden="true" style="left:-3vw;top:30px">Closing</div><div class="wrap"><div class="head"><span class="kick">Purchase or sale of a business</span><h2 class="split">Eight steps to the closing table.</h2>
 <p class="lead">Buyers and sellers of businesses and professional practices (doctors, dentists, veterinarians and more), from the simplest “mom and pop” business up to automobile dealerships. For many people it is the largest and most complicated transaction of their life.</p></div>
-<div class="sale"><div class="rail" aria-hidden="true"><i></i></div>{sale}</div>
+<div class="sale"><span class="rail" aria-hidden="true"><i></i></span>{sale}</div>
 <div class="two" style="margin-top:60px"><div class="dq"><h3>If you are the Seller</h3><blockquote>“At the end of the transaction, you would like to be assured that you will ultimately receive the full cash value of your business, and without continuing liability to the person(s) now attempting to run your former business.”</blockquote></div>
 <div class="dq"><h3>If you are the Buyer</h3><blockquote>“At the end of the transaction, you would like to be assured that you have received everything that you paid for, without any surprises, and without any liability for whatever the former owner might have done in the past.”</blockquote></div></div>
 <p class="note">“This is an overly simplified explanation of a complex process.” Steps summarized from his website.</p></div></section>
